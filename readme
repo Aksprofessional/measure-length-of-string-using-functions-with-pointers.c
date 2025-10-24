@@ -1,0 +1,21 @@
+// c program to measure length of string using functions with pointers.
+#include <stdio.h>
+
+void mystrlen(char[]);
+
+int main() {
+    char a[]="amit";
+    mystrlen(a);
+    return 0;
+}
+
+void mystrlen(char p[])
+{
+    int b=0;
+    while(*p){
+        ++p;
+        ++b;
+    }
+    ++b;
+    printf("%d",b);
+}
